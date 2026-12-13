@@ -1,0 +1,9 @@
+SKU,Name,Category,UnitPriceUSD,Stock,ReorderLevel,LowStock
+"CBL-230","USB-C Cable","Tech Accessories",8.99,1,4,true
+"CLP-140","Binder Clips","Desk Accessories",3.20,20,5,false
+"LMP-180","LED Desk Lamp","Desk Accessories",24.90,9,3,false
+"MSE-240","Wireless Mouse","Tech Accessories",18.50,0,2,true
+"NB-101","A5 Notebook","Stationery",4.25,12,5,false
+"ORG-120","Desk Organizer","Desk Accessories",12.50,3,3,true
+"PAD-310","Sticky Notes","Stationery",2.75,8,5,false
+"PEN-201","Blue Ballpoint Pen","Stationery",1.50,36,10,false
